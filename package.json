@@ -1,0 +1,29 @@
+{
+  "name": "cyber-mini",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "date-fns": "^4.1.0",
+    "lucide-react": "^0.563.0",
+    "next": "14.2.5",
+    "osx-temperature-sensor": "^1.0.8",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "recharts": "^3.7.0",
+    "systeminformation": "5.22.9"
+  },
+  "devDependencies": {
+    "@types/node": "25.0.10",
+    "@types/react": "19.2.9",
+    "autoprefixer": "10.4.19",
+    "postcss": "8.4.38",
+    "tailwindcss": "3.4.6",
+    "typescript": "5.5.4"
+  }
+}
